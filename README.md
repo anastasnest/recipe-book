@@ -1,6 +1,7 @@
 # Recipe Book
 
 ## My Recipes
-- Syrniki
 
+* Syrniki
+* Pancakes
 
