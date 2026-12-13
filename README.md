@@ -1,6 +1,6 @@
 # Recipe Book
 
 ## My Recipes
-- Syrniki
 
+* Syrniki (cottage cheese pancakes)
 
