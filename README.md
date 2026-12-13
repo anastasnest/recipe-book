@@ -1,8 +1,6 @@
-\# Recipe Book
+# Recipe Book
 
+## My Recipes
+- Syrniki
 
-
-\## Recipes
-
-\- Syrniki
 
